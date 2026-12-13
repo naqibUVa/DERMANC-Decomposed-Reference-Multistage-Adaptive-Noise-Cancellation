@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "DERMANC: heart rate estimation from PPG with mode-decomposed accelerometer references"
+authors:
+  - family-names: Talukdar
+    given-names: Md Toky Foysal
+  - family-names: Pathan
+    given-names: Naqib Sad
+preferred-citation:
+  type: article
+  title: "Multistage adaptive noise cancellation scheme for heart rate estimation from PPG signal utilizing mode based decomposition of acceleration data"
+  authors:
+    - family-names: Talukdar
+      given-names: Md Toky Foysal
+    - family-names: Pathan
+      given-names: Naqib Sad
+    - family-names: Fattah
+      given-names: Shaikh Anowarul
+    - family-names: Quamruzzaman
+      given-names: Muhammad
+    - family-names: Saquib
+      given-names: Mohammad
+  journal: "IEEE Access"
+  volume: 10
+  start: 59759
+  end: 59771
+  year: 2022
+  publisher:
+    name: IEEE
+  doi: 10.1109/ACCESS.2022.3168742

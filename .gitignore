@@ -1,0 +1,15 @@
+# Dataset is not redistributed -- see Dataset/README.md
+Dataset/*
+!Dataset/README.md
+*.mat
+
+# Outputs (CSV, figures, comparison_report.pdf)
+results/
+
+# Python / MATLAB / OS
+__pycache__/
+*.py[cod]
+.venv/
+*.asv
+.DS_Store
+desktop.ini
