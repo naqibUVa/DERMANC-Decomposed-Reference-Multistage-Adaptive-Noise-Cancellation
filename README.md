@@ -127,4 +127,5 @@ The IEEE Signal Processing Cup 2015 dataset was introduced with TROIKA. Please c
 
 ## License
 
-MIT (see [LICENSE](LICENSE)).
+Copyright (c) 2022 Md Toky Foysal Talukdar, Naqib Sad Pathan.  
+Licensed under the Creative Commons Attribution-NonCommercial 4.0 International Public License (CC BY-NC 4.0) — see [LICENSE](LICENSE).
